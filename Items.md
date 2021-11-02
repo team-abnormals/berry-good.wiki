@@ -1,10 +1,10 @@
 ## Food
-### Sweet Berry Mince
-Sweet Berry Mince is crafted from Sweet Berries and a Raw Porkchop. It fills 5 hunger points and provides 2 saturation.
-### Sweet Berry Meatballs
-Sweet Berry Meatballs are obtained from cooking Sweet Berry Mince in a Furnace, Smoker. or Campfire. It fills 10 hunger points and provides 14 saturation.
+### Sweet Berry Mince `berry_good:sweet_berry_mince`
+Sweet Berry Mince is crafted from [Sweet Berries](https://minecraft.fandom.com/wiki/Sweet_Berries) and a [Raw Porkchop](https://minecraft.fandom.com/wiki/Raw_Porkchop). It fills 5 hunger points and provides 2 saturation.
+### Sweet Berry Meatballs `berry_good:sweet_berry_meatballs`
+Sweet Berry Meatballs are obtained from cooking Sweet Berry Mince in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Raw_Porkchop). It fills 10 hunger points and provides 14 saturation.
 ## Misc
-### Sweet Berry Pips
-Sweet Berry Pips replace the placing of Sweet Berry Bushes with Sweet Berries, to make for a less annoying experience when eating Sweet Berries. They are crafted from Sweet Berries.
-### Music Disc - Fox
-Fox is a Music Disc by Mista Jub that has a 1% (configurable) chance of spawning in a Fox's mouth.
+### Sweet Berry Pips `berry_good:sweet_berry_pips`
+Sweet Berry Pips are now used to place Sweet Berry Bushes instead of Sweet Berries, to make them less annoying to it (configurable). They are crafted from Sweet Berries.
+### Music Disc - Fox `berry_good:music_disc_fox`
+Fox is a [Music Disc](https://minecraft.fandom.com/wiki/Music_Disc) by [Mista Jub](https://twitter.com/mistajub?lang=en) that has a 1% (configurable) chance of spawning in a [Fox](https://minecraft.fandom.com/wiki/Fox)'s mouth.
