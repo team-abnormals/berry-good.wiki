@@ -1,1 +1,3 @@
-Welcome to the Berry Good wiki!
+![](https://i.imgur.com/15kmjKU.png)
+
+[Berry Good](https://www.curseforge.com/minecraft/mc-mods/berry-good) improves berries in simple ways, such as moving bush placement to pips, so you don’t accidentally place them.
