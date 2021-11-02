@@ -17,6 +17,7 @@ Sweet Berry Meatballs are obtained from cooking Sweet Berry Mince in a [Furnace]
 
 Sweet Berry Pips are now used to place Sweet Berry Bushes instead of Sweet Berries, to make them less annoying to it (configurable). They are crafted from Sweet Berries.
 
-### Music Disc - Fox ## `berry_good:music_disc_fox`
+### Music Disc - Fox
+`berry_good:music_disc_fox`
 
 Fox is a [Music Disc](https://minecraft.fandom.com/wiki/Music_Disc) by [Mista Jub](https://twitter.com/mistajub?lang=en) that has a 1% (configurable) chance of spawning in a [Fox](https://minecraft.fandom.com/wiki/Fox)'s mouth.
