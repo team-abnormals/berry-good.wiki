@@ -15,7 +15,7 @@ Sweet Berry Meatballs are obtained from cooking Sweet Berry Mince in a [Furnace]
 ### Sweet Berry Pips
 `berry_good:sweet_berry_pips`
 
-Sweet Berry Pips are now used to place Sweet Berry Bushes instead of Sweet Berries, to make them less annoying to it (configurable). They are crafted from Sweet Berries.
+Sweet Berry Pips are now used to place Sweet Berry Bushes instead of Sweet Berries, to make them less annoying to eat (configurable). They are crafted from Sweet Berries.
 
 ### Music Disc - Fox
 `berry_good:music_disc_fox`
