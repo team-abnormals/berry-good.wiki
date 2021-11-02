@@ -6,9 +6,9 @@
 > Sweet Berry Mince is crafted from [Sweet Berries](https://minecraft.fandom.com/wiki/Sweet_Berries) and a [Raw Porkchop](https://minecraft.fandom.com/wiki/Raw_Porkchop). It fills 5 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 2 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
 
 ### Sweet Berry Meatballs
-`berry_good:sweet_berry_meatballs`
-
-Sweet Berry Meatballs are obtained from cooking Sweet Berry Mince in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It fills 10 Hunger points and provides 14 Saturation.
+> `berry_good:sweet_berry_meatballs`
+> 
+> Sweet Berry Meatballs are obtained from cooking Sweet Berry Mince in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It fills 10 Hunger points and provides 14 Saturation.
 
 ## Misc
 
