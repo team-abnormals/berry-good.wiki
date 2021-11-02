@@ -1,7 +1,7 @@
 ## Food
 
 ### Sweet Berry Mince
-`berry_good:sweet_berry_mince` ![](https://github.com/team-abnormals/berry-good/blob/main/src/main/resources/assets/berry_good/textures/item/sweet_berry_meatballs.png)
+`berry_good:sweet_berry_mince` ![](https://github.com/team-abnormals/berry-good/blob/main/src/main/resources/assets/berry_good/textures/item/sweet_berry_meatballs.png=250x250)
 
 Sweet Berry Mince is crafted from [Sweet Berries](https://minecraft.fandom.com/wiki/Sweet_Berries) and a [Raw Porkchop](https://minecraft.fandom.com/wiki/Raw_Porkchop). It fills 5 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 2 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
 
